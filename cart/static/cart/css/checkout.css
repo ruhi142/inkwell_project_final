@@ -188,8 +188,35 @@
   background: var(--paper-2); border-radius: var(--radius-m); padding:16px 20px; margin-bottom:24px;
   font-size:13.5px; color: var(--charcoal); text-align:left; line-height:1.6;
 }
-.chk-confirm-actions{ display:flex; gap:16px; justify-content:center; }
+.chk-confirm-actions{
+  display:flex; gap:16px; justify-content:center; flex-wrap:wrap;
+}
 
+.chk-confirm-actions a,
+.chk-confirm-actions a.btn-hero-primary{
+  display:inline-flex; align-items:center; justify-content:center;
+  padding:14px 28px;
+  background: var(--ink);
+  color:#fff;
+  border:1.5px solid var(--ink);
+  border-bottom:1.5px solid var(--ink);   /* kills the gold underline */
+  border-radius: var(--radius-s);
+  font-family: var(--font-body);
+  font-size:14px; font-weight:700; letter-spacing:0.02em;
+  text-decoration:none;
+  box-shadow:none;
+  line-height:1.2;
+  cursor:pointer;
+  transition: background .15s, border-color .15s;
+}
+.chk-confirm-actions a:hover,
+.chk-confirm-actions a.btn-hero-primary:hover{
+  background: var(--gold-dark);
+  border-color: var(--gold-dark);
+  color:#fff;
+}
+.chk-confirm-actions a::before,
+.chk-confirm-actions a::after{ display:none; content:none; }
 /* ============ PRICE DETAILS SIDEBAR ============ */
 .chk-side{
   background: var(--card); border:1px solid var(--line); border-radius: var(--radius-l);
